@@ -251,7 +251,7 @@ em { color: #374151; }
 
 .funding-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; margin-top: 16px; }
 .funding-logos a { text-decoration: none; }
-.funding-logos img { display: block; height: 60px; width: auto; }
+.funding-logos img { display: block; height: 60px; width: auto; max-width: 100%; object-fit: contain; }
 .logo-placeholder {
   display: flex;
   align-items: center;
