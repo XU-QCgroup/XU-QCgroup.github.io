@@ -5,7 +5,7 @@
 {% endcomment %}
 <figure class="figure {{ include.class }}">
   {% if include.src and include.src != "" %}
-    <img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | escape }}" loading="lazy" />
+    <a href="{{ include.src | relative_url }}" title="Open full size"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | escape }}" loading="lazy" /></a>
   {% else %}
     <div class="figure-placeholder" role="img" aria-label="Figure placeholder">
       <span class="figure-placeholder-label">Figure placeholder</span>
