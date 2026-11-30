@@ -1,15 +1,25 @@
-# Papers from recent_since onward are listed under "Recent"; older ones are grouped by topic.
+# Papers are listed in the order below, so keep them newest first.
+# Papers from recent_since onward appear under "Recent"; older ones are grouped by topic.
 # The PI's name is bolded and group members (group_authors in _config.yml) are marked automatically.
-# Optional: toc: images/toc/<file>.png shows a table-of-contents graphic beside the entry.
+# volume and pages are optional. Optional: toc: images/toc/<file>.png shows a table-of-contents graphic.
 
 recent_since: 2023
 
 topics:
   - Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
   - Applications to Molecular Recognition and Chemical Systems
-  - Software and Infrastructure
+  - Software and High-Performance Computing
 
 papers:
+  - authors: Y. L. Kim, Y. Han, P. Xu, M. K. Rahman, M. S. Gordon, and J. W. Evans
+    title: "Multiscale modeling of transport-mediated catalytic reactions in linear nanopores: PNB conversion in MSN"
+    journal: Journal of Chemical Theory and Computation
+    volume: "22"
+    pages: 2529–2539
+    year: 2026
+    doi: 10.1021/acs.jctc.5c01748
+    topic: Applications to Molecular Recognition and Chemical Systems
+
   - authors: M. Schlinsog, T. Sattasathuchana, P. Xu, E. B. Guidez, M. K. Gilson, M. J. Potter, M. S. Gordon, and S. P. Webb
     title: Computation of protein–ligand binding free energies with a quantum mechanics-based mining minima algorithm
     journal: Journal of Chemical Theory and Computation
@@ -17,6 +27,23 @@ papers:
     pages: 4236–4265
     year: 2025
     doi: 10.1021/acs.jctc.4c01707
+    topic: Applications to Molecular Recognition and Chemical Systems
+
+  - authors: G. P. Laurent, S. L. Leonard, M. Halder, D. B. Culver, P. Xu, M. S. Gordon, and F. A. Perras
+    title: Preferred orientation of a physisorbed molecular catalyst and implications for selectivity
+    journal: ACS Physical Chemistry Au
+    volume: "5"
+    pages: 293–301
+    year: 2025
+    doi: 10.1021/acsphyschemau.5c00007
+    topic: Applications to Molecular Recognition and Chemical Systems
+
+  - authors: P. Xu, T. Sattasathuchana, S. P. Webb, M. S. Gordon, and E. B. Guidez
+    title: Advances in quantum mechanical methods for the computation of protein–ligand binding free energy
+    journal: Frontiers in Computational Chemistry, Vol. 8 (Bentham Science)
+    pages: 166–235
+    year: 2025
+    doi: 10.2174/9798898812164125080007
     topic: Applications to Molecular Recognition and Chemical Systems
 
   - authors: P. Xu, S. L. Leonard, W. O’Brien, and M. S. Gordon
@@ -28,7 +55,7 @@ papers:
     doi: 10.1021/acs.jpca.3c05115
     topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
 
-  - authors: T. Sattasathuchana, P. Xu, et al.
+  - authors: T. Sattasathuchana, P. Xu, C. Bertoni, Y. L. Kim, S. S. Leang, B. Q. Pham, and M. S. Gordon
     title: "The effective fragment molecular orbital method: Achieving high scalability and accuracy for large systems"
     journal: Journal of Chemical Theory and Computation
     volume: "20"
@@ -37,6 +64,23 @@ papers:
     doi: 10.1021/acs.jctc.3c01309
     topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
 
+  - authors: M. Sosonkina, G. Mateescu, P. Xu, T. Sattasathuchana, B. Pham, M. S. Gordon, and S. S. Leang
+    title: Runtime performance of a GAMESS quantum chemistry application offloaded to GPUs
+    journal: "Concurrency and Computation: Practice and Experience"
+    volume: "36"
+    pages: e8244
+    year: 2024
+    doi: 10.1002/cpe.8244
+    topic: Software and High-Performance Computing
+
+  - authors: T. Sattasathuchana, P. Xu, D. Oryspayev, C. Bertoni, L. B. Roskop, and M. S. Gordon
+    title: Performance portability of electron repulsion integrals and their related methods across peta to exascale architectures
+    journal: "SC24-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis"
+    pages: 1943–1954
+    year: 2024
+    doi: 10.1109/SCW63240.2024.00244
+    topic: Software and High-Performance Computing
+
   - authors: F. Zahariev, P. Xu, B. M. Westheimer, S. Webb, J. Galvez Vallejo, A. Tiwari, V. Sundriyal, M. Sosonkina, J. Shen, G. Schoendorff, et al.
     title: "The general atomic and molecular electronic structure system (GAMESS): Novel methods on novel architectures"
     journal: Journal of Chemical Theory and Computation
@@ -44,7 +88,32 @@ papers:
     pages: 7031–7055
     year: 2023
     doi: 10.1021/acs.jctc.3c00379
-    topic: Software and Infrastructure
+    topic: Software and High-Performance Computing
+
+  - authors: B. Q. Pham, L. Carrington, A. Tiwari, S. S. Leang, M. Alkan, C. Bertoni, D. Datta, T. Sattasathuchana, P. Xu, and M. S. Gordon
+    title: "Porting fragmentation methods to GPUs using an OpenMP API: Offloading the resolution-of-the-identity second-order Møller–Plesset perturbation method"
+    journal: Journal of Chemical Physics
+    volume: "158"
+    pages: "164115"
+    year: 2023
+    doi: 10.1063/5.0143424
+    topic: Software and High-Performance Computing
+
+  - authors: P. Xu, B. M. Westheimer, M. Schlinsog, T. Sattasathuchana, G. Elliott, M. S. Gordon, and E. Guidez
+    title: "The effective fragment potential: An ab initio force field"
+    journal: Reference Module in Chemistry, Molecular Sciences and Chemical Engineering (Elsevier)
+    year: 2023
+    doi: 10.1016/B978-0-12-821978-2.00141-0
+    topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
+
+  - authors: B. Chapman, B. Pham, C. Yang, C. Daley, C. Bertoni, D. Kulkarni, D. Oryspayev, E. D’Azevedo, J. Doerfert, K. Zhou, et al.
+    title: "Outcomes of OpenMP hackathon: OpenMP application experiences with the offloading model (Part II)"
+    journal: Lecture Notes in Computer Science
+    volume: "12870"
+    pages: 81–95
+    year: 2021
+    doi: 10.1007/978-3-030-85262-7_6
+    topic: Software and High-Performance Computing
 
   - authors: P. Xu, T. Sattasathuchana, E. Guidez, S. P. Webb, K. Montgomery, H. Yasini, I. F. M. Pedreira, and M. S. Gordon
     title: Computation of host–guest binding free energies with a new quantum mechanics based mining minima algorithm
@@ -71,7 +140,7 @@ papers:
     pages: "154102"
     year: 2020
     doi: 10.1063/5.0005188
-    topic: Software and Infrastructure
+    topic: Software and High-Performance Computing
 
   - authors: M. Alkan, P. Xu, and M. S. Gordon
     title: Many-body dispersion in molecular clusters
@@ -89,6 +158,24 @@ papers:
     pages: 8460–8475
     year: 2019
     doi: 10.1021/acs.jpca.9b05801
+    topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
+
+  - authors: P. Xu, E. B. Guidez, C. Bertoni, and M. S. Gordon
+    title: "Perspective: Ab initio force field methods derived from quantum mechanics"
+    journal: Journal of Chemical Physics
+    volume: "148"
+    pages: "090901"
+    year: 2018
+    doi: 10.1063/1.5009551
+    topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
+
+  - authors: E. B. Guidez, P. Xu, and M. S. Gordon
+    title: Derivation and implementation of the gradient of the R<sup>−7</sup> dispersion interaction in the effective fragment potential method
+    journal: Journal of Physical Chemistry A
+    volume: "120"
+    pages: 639–647
+    year: 2016
+    doi: 10.1021/acs.jpca.5b11042
     topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
 
   - authors: P. Xu and R. Hoffmann
@@ -110,6 +197,15 @@ papers:
     topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
 
   - authors: P. Xu and M. S. Gordon
+    title: "Renormalized coupled cluster approaches in the cluster-in-molecule framework: Predicting vertical electron binding energies of the anionic water clusters (H<sub>2</sub>O)<sub>n</sub><sup>−</sup>"
+    journal: Journal of Physical Chemistry A
+    volume: "118"
+    pages: 7548–7559
+    year: 2014
+    doi: 10.1021/jp5015498
+    topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
+
+  - authors: P. Xu and M. S. Gordon
     title: Charge transfer interaction using quasiatomic minimal-basis orbitals in the effective fragment potential method
     journal: Journal of Chemical Physics
     volume: "139"
@@ -118,11 +214,91 @@ papers:
     doi: 10.1063/1.4829509
     topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
 
-# Preprints, talks and posters (newest first).
+  - authors: M. S. Gordon, Q. A. Smith, P. Xu, and L. V. Slipchenko
+    title: Accurate first principles model potentials for intermolecular interactions
+    journal: Annual Review of Physical Chemistry
+    volume: "64"
+    pages: 553–578
+    year: 2013
+    doi: 10.1146/annurev-physchem-040412-110031
+    topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
+
+  - authors: S. R. Pruitt, S. S. Leang, P. Xu, D. G. Fedorov, and M. S. Gordon
+    title: "Hexamers and witchamers: Which hex do you choose?"
+    journal: Computational and Theoretical Chemistry
+    volume: "1021"
+    pages: 70–83
+    year: 2013
+    doi: 10.1016/j.comptc.2013.06.030
+    topic: Methods for Noncovalent Interactions and Fragment-Based Quantum Chemistry
+
+  - authors: P. Xu, M. S. Gordon, and B. Nguyen
+    title: "Theoretical study of the binding of silane (SiH<sub>4</sub>) with borane (BH<sub>3</sub>), diborane (B<sub>2</sub>H<sub>6</sub>), and boron trichloride (BCl<sub>3</sub>): The role of core-electron correlation"
+    journal: Journal of Physical Chemistry A
+    volume: "116"
+    pages: 11668–11672
+    year: 2012
+    doi: 10.1021/jp306765b
+    topic: Applications to Molecular Recognition and Chemical Systems
+
+preprints:
+  - authors: Y. Shen, M. Sosonkina, P. Xu, and M. S. Gordon
+    title: "An agentic workflow for legacy HPC modernization: Converting the two-electron-integral core of GAMESS"
+    arxiv: "2608.12249"
+    year: 2026
+
+  - authors: E. Coleman, Y. Shen, M. Sosonkina, and P. Xu
+    title: Validating LLM-modernized scientific software through differential fault injection
+    arxiv: "2608.14527"
+    year: 2026
+
+# Selected talks and posters (newest first).
 presentations:
+  - authors: P. Xu
+    title: "Dispersion as a gateway to many-body structure in the effective fragment potential (EFP) method: A spherical tensor perspective"
+    event: "Telluride Science Workshop, Many-Body Interactions: From Quantum Mechanics to Force Fields, Telluride, CO"
+    kind: Invited talk
+    date: June 2026
+
   - authors: C. Fundell and P. Xu   # TODO: confirm author list
     title: ""                       # TODO: poster title
     event: 56th Midwest Theoretical Chemistry Conference, University of Minnesota Twin Cities
     kind: Poster
     date: May 2026
     note: Best Poster Award
+
+  - authors: P. Xu, J. Hayes, T. Sattasathuchana, and M. S. Gordon
+    title: "GPU-accelerated effective fragment molecular orbital Monte Carlo (EFMO-MC) for gas physisorption: A first-principles framework for adsorption in porous materials"
+    event: Pacifichem 2025, Honolulu, HI
+    kind: Invited talk
+    date: December 2025
+
+  - authors: P. Xu
+    title: "High-accuracy and high-performance quantum mechanical methods for nanomaterials and biomolecules: A fragmentation approach"
+    event: Department of Chemistry, University of Iowa
+    kind: Invited department talk
+    date: October 2024
+
+  - authors: P. Xu, T. Sattasathuchana, and M. S. Gordon
+    title: "Effective fragment molecular orbital (EFMO) method: Nanomaterials, biomolecules and beyond"
+    event: "ACS Spring 2023, symposium “QM/QM and Embedding Models”"
+    kind: Invited talk
+    date: March 2023
+
+  - authors: P. Xu, T. Sattasathuchana, and M. S. Gordon
+    title: "Effective fragment molecular orbital (EFMO) method: Ab initio-based fragmentation approach for large systems"
+    event: "APS March Meeting 2023, symposium “Electronic Structure in Open Science”"
+    kind: Invited talk
+    date: March 2023
+
+  - authors: P. Xu, T. Sattasathuchana, and M. S. Gordon
+    title: Effective fragment molecular orbital (EFMO) method beyond water clusters
+    event: 12th WATOC Conference
+    kind: Invited lecture
+    date: July 2022
+
+  - authors: C. Daley, K. Ravikumar, M. Del Ben, M. Lin, and P. Xu
+    title: "Outcomes of OpenMP hackathon: OpenMP application experiences with the offloading model"
+    event: 17th International Workshop on OpenMP
+    kind: Invited talk
+    date: September 2021

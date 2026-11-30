@@ -4,7 +4,7 @@
   <div>
     {% include authors.html authors=pub.authors %},
     “{{ pub.title }},”
-    <em>{{ pub.journal }}</em> <strong>{{ pub.volume }}</strong>, {{ pub.pages }} ({{ pub.year }}).
+    <em>{{ pub.journal }}</em>{% if pub.volume %} <strong>{{ pub.volume }}</strong>{% endif %}{% if pub.pages %}, {{ pub.pages }}{% endif %} ({{ pub.year }}).
     <a class="doi" href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI</a>
   </div>
 </li>

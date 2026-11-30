@@ -1,0 +1,11 @@
+<div class="funding-logos">
+  {% for funder in site.data.funding %}
+    <a href="{{ funder.url }}" target="_blank" rel="noopener" title="{{ funder.name }}">
+      {% if funder.logo and funder.logo != "" %}
+        <img src="{{ funder.logo | relative_url }}" alt="{{ funder.name }}" loading="lazy" />
+      {% else %}
+        <span class="logo-placeholder">Logo placeholder: {{ funder.name }}</span>
+      {% endif %}
+    </a>
+  {% endfor %}
+</div>

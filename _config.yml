@@ -9,10 +9,6 @@ url: https://xu-qcgroup.github.io
 baseurl: ""
 lang: en
 
-# Shown in the footer and on the Research page when filled in.
-# TODO: add the funding acknowledgment, e.g. "Supported by the U.S. DOE Office of Science, BES, ..."
-funding: ""
-
 # Private visit counting with GoatCounter (https://www.goatcounter.com, free, no cookies).
 # Set to your GoatCounter code, e.g. "xu-qcgroup" for xu-qcgroup.goatcounter.com.
 # Only counts on the published site, not local previews. Leave empty to turn off.

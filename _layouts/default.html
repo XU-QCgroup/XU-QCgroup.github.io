@@ -43,7 +43,6 @@
         © {{ site.time | date: "%Y" }} XU-QCgroup ·
         {% for link in site.data.links.institutions %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
       </p>
-      {% if site.funding != "" %}<p>{{ site.funding }}</p>{% endif %}
       <p class="muted">Last updated {{ site.time | date: "%B %-d, %Y" }} · Hosted by GitHub Pages</p>
     </div>
   </footer>
