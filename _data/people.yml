@@ -36,7 +36,7 @@
 - section: Postdoctoral Researchers
   members:
     - name: Gregory Curtin
-      photo: ""      # TODO: images/people/gregory-curtin.jpg
+      photo: images/people/gregory-curtin.jpg
       role: Postdoctoral Research Associate, Ames National Laboratory   # TODO: confirm title
       interests: ""  # TODO
       project: ""    # TODO
