@@ -1,0 +1,10 @@
+# Funding agencies shown as a logo row on the Home and Research pages.
+# Put logo files in images/funding/ (PNG or SVG, about 120 px tall) and set logo.
+# Without a logo, a labeled placeholder box is shown.
+- name: U.S. Department of Energy, Office of Science
+  url: https://www.energy.gov/science/office-science
+  logo: ""   # TODO: images/funding/doe-office-of-science.png
+
+- name: Ames National Laboratory (LDRD)
+  url: https://www.ameslab.gov/
+  logo: ""   # TODO: images/funding/ames-national-laboratory.png

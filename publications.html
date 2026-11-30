@@ -8,7 +8,7 @@ description: >-
 <section class="hero">
   <h1>Publications</h1>
   <p>
-    Selected publications from the XU-QCgroup in quantum chemistry,
+    Publications from the XU-QCgroup in quantum chemistry,
     noncovalent interactions, fragment-based methods, molecular recognition,
     and scientific software infrastructure.
   </p>
@@ -29,7 +29,7 @@ description: >-
 </section>
 
 <section class="section">
-  <h2>Earlier Selected Publications</h2>
+  <h2>Earlier Publications</h2>
   {% for topic in pubs.topics %}
     {% assign in_topic = "" %}
     {% for pub in pubs.papers %}{% if pub.year < pubs.recent_since and pub.topic == topic %}{% assign in_topic = "yes" %}{% endif %}{% endfor %}
@@ -45,13 +45,27 @@ description: >-
 </section>
 
 <section class="section">
-  <h2>Preprints, Talks, and Posters</h2>
+  <h2>Preprints</h2>
+  <ol class="pub-list">
+    {% for item in pubs.preprints %}
+      <li>
+        {% include authors.html authors=item.authors %},
+        “{{ item.title }},”
+        <em>arXiv</em>:{{ item.arxiv }} ({{ item.year }}).
+        <a class="doi" href="https://arxiv.org/abs/{{ item.arxiv }}" target="_blank" rel="noopener">arXiv</a>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section">
+  <h2>Selected Talks and Posters</h2>
   <ol class="pub-list">
     {% for item in pubs.presentations %}
       <li>
         {% include authors.html authors=item.authors %},
         {% if item.title != "" %}“{{ item.title }},”{% endif %}
-        {{ item.kind }}, {{ item.event }}, {{ item.date }}.
+        {{ item.event }}, {{ item.date }}. ({{ item.kind }})
         {% if item.note %}<strong>{{ item.note }}.</strong>{% endif %}
         {% if item.url %}<a class="doi" href="{{ item.url }}" target="_blank" rel="noopener">Link</a>{% endif %}
       </li>

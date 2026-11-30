@@ -1,6 +1,33 @@
 # Newest items appear first automatically; the home page shows the latest three.
-# date: YYYY-MM (used for sorting)   label: what readers see
+# date: YYYY-MM (used for sorting; use just YYYY if the month is unknown)   label: what readers see
 # image and image_alt are optional.
+- date: 2026-08
+  label: August 2026
+  text: >-
+    Two new preprints on AI-assisted modernization of scientific software:
+    <a href="https://arxiv.org/abs/2608.12249">an agentic workflow for converting the
+    two-electron-integral core of GAMESS</a>, and
+    <a href="https://arxiv.org/abs/2608.14527">validating LLM-modernized code through
+    differential fault injection</a>.
+
+- date: 2026-07
+  label: July 2026
+  text: Peng Xu has been appointed Group Leader at Ames National Laboratory.
+
+- date: 2026-06
+  label: June 2026
+  text: >-
+    Peng Xu gave an invited talk on many-body dispersion in the effective fragment
+    potential method at the Telluride Science Workshop “Many-Body Interactions: From
+    Quantum Mechanics to Force Fields.”
+
+# TODO: add the SULI student's name if they agree
+- date: 2026-06
+  label: Summer 2026
+  text: >-
+    The group hosted a summer intern through the DOE Science Undergraduate Laboratory
+    Internships (SULI) program.
+
 - date: 2026-06
   label: June 2026
   text: The XU-QCgroup website has been updated with new research directions.
@@ -13,3 +40,27 @@
     Minnesota Twin Cities.
   image: images/news/connor-best-poster-mwtcc-2026.jpg
   image_alt: Connor Fundell's Best Poster Award from the 56th Midwest Theoretical Chemistry Conference
+
+- date: "2026"   # TODO: month Gregory started
+  label: "2026"
+  text: Welcome to Gregory Curtin, who joins the group as a postdoctoral researcher.
+
+- date: "2026"
+  label: "2026"
+  text: >-
+    New funding: Peng Xu is co-PI on a DOE Basic Energy Sciences project on
+    excited-state reaction processes in complex environments (2026–2029) and on an
+    Ames National Laboratory LDRD project on noisy quantum computing (2026–2027).
+
+- date: 2025-12
+  label: December 2025
+  text: >-
+    Peng Xu gave an invited talk at Pacifichem 2025 in Honolulu on GPU-accelerated
+    EFMO Monte Carlo simulations of gas adsorption in porous materials.
+
+- date: "2025"
+  label: "2025"
+  text: >-
+    Peng Xu is leading <strong>MagSynth</strong>, a DOE Biological and Environmental
+    Research project that integrates artificial intelligence and synthetic biology to
+    design magnetosomes for critical mineral sequestration.

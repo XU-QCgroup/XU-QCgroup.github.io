@@ -1,8 +1,8 @@
 ---
 title: Research
 description: >-
-  Fragment-based quantum chemistry and embedding theory, automated workflows and
-  scientific software, and binding free energies for molecular recognition.
+  Fragment-based quantum chemistry and embedding theory, GPU-accelerated scientific
+  software, binding free energies, and critical materials, adsorption and catalysis.
 ---
 <section class="hero">
   <h1>Research</h1>
@@ -31,10 +31,16 @@ description: >-
     open-shell and multireference EFMO, EFP fragments with electronically complex
     character, and spherical formulations of the effective fragment potential method.
   </p>
+  <p>
+    Accurate intermolecular interactions are at the core of this work, including
+    many-body and higher-order (R<sup>−7</sup>, R<sup>−8</sup>) dispersion and ab initio
+    force fields. We are also extending these methods to excited-state reaction processes
+    in complex environments.
+  </p>
 </section>
 
 <section class="section">
-  <h2>Automated Workflows and Scientific Software</h2>
+  <h2>Scientific Software, GPUs, and Automated Workflows</h2>
   {% include figure.html src="" placeholder="Workflow: peptide sequence → predicted metal–peptide structure → high-throughput binding free energies" %}
   <p>
     We build computational workflows that connect molecular structure, quantum
@@ -46,6 +52,13 @@ description: >-
     We are also interested in developing interfaces and APIs that make advanced
     fragmentation methods in GAMESS easier to use, automate, and integrate into
     broader computational chemistry workflows.
+  </p>
+  <p>
+    To run these methods at scale, we port fragmentation methods in GAMESS to GPUs with
+    OpenMP offloading, including second-order perturbation theory and electron repulsion
+    integrals, on pre-exascale and exascale supercomputers. We are also using AI agents and
+    large language models to modernize legacy scientific code, together with testing
+    methods that check the modernized software stays correct.
   </p>
 </section>
 
@@ -67,10 +80,26 @@ description: >-
 </section>
 
 <section class="section">
+  <h2>Critical Materials, Adsorption, and Catalysis</h2>
+  {% include figure.html src="" placeholder="e.g. a CO<sub>2</sub> adsorption snapshot from EFMO Monte Carlo, or a MagSynth magnetosome schematic" %}
+  <p>
+    We apply fragment-based methods to energy and materials problems. Our MagSynth project
+    combines artificial intelligence and synthetic biology to design magnetosomes, the
+    magnetic nanoparticles made by bacteria, for sequestering critical minerals.
+  </p>
+  <p>
+    We also develop GPU-accelerated effective fragment molecular orbital Monte Carlo
+    simulations of gas adsorption and separation in porous materials, including CO<sub>2</sub>
+    capture, and model how adsorption, transport, and reaction interact in nanoporous
+    catalysts.
+  </p>
+</section>
+
+<section class="section">
   <h2>Emerging Directions and Collaborative Frontiers</h2>
   <p>
     We are interested in collaborations that connect fragment-based quantum chemistry
-    with quantum computing, machine learning, artificial intelligence, and data-driven
+    with quantum computing (including algorithms for today's noisy quantum hardware), machine learning, artificial intelligence, and data-driven
     molecular modeling. These directions are especially promising for accelerating
     electronic-structure calculations, improving molecular representations, and
     building predictive models for complex chemical systems.
@@ -82,9 +111,8 @@ description: >-
   </p>
 </section>
 
-{% if site.funding != "" %}
 <section class="section">
   <h2>Funding</h2>
-  <p>{{ site.funding }}</p>
+  <p>We gratefully acknowledge support from:</p>
+  {% include funding.html %}
 </section>
-{% endif %}

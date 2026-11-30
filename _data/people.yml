@@ -11,7 +11,13 @@
       role: >-
         Group Leader, Ames National Laboratory<br>
         Adjunct Assistant Professor, Department of Chemistry, Iowa State University
-      bio: ""   # TODO: 2-3 sentences: PhD (where, advisor), postdoc, current positions
+      bio: >-
+        Peng earned a B.S. (Honours Class I) in Chemistry from the University of Sydney
+        and a Ph.D. in Physical Chemistry from Iowa State University with Prof. Mark S.
+        Gordon. After postdoctoral research at Cornell University with Profs. Roald Hoffmann
+        and Neil W. Ashcroft and at Iowa State with Prof. Gordon, Peng joined Ames
+        Laboratory as a scientist in 2018. Honors include the Dell–Intel Young Investigator
+        Award at the 59th Sanibel Symposium (2019).
       interests_summary: >-
         First-principles theories and scalable computational frameworks for complex
         chemical and biological systems.
