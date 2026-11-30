@@ -41,8 +41,8 @@
   image: images/news/connor-best-poster-mwtcc-2026.jpg
   image_alt: Connor Fundell's Best Poster Award from the 56th Midwest Theoretical Chemistry Conference
 
-- date: "2026"   # TODO: month Gregory started
-  label: "2026"
+- date: 2025-10
+  label: October 2025
   text: Welcome to Gregory Curtin, who joins the group as a postdoctoral researcher.
 
 - date: "2026"

@@ -62,7 +62,7 @@ Needs Ruby ≥ 2.7 and Jekyll: `gem install jekyll`, then `jekyll serve` and ope
 - `_data/links.yml`: Ames Lab profile, ISU profile, CV
 - `_data/people.yml`: Gregory Curtin's photo, title, interests, project, email; review Sam's draft interests/project
 - `_data/publications.yml`: Connor's poster title and author list
-- `_data/news.yml`: month Gregory started; SULI student's name (optional)
+- `_data/news.yml`: SULI student's name (optional)
 - `contact.html`: `office` (building and room)
 - `opportunities.html`: `status` (current openings)
 - Figures: 4 placeholders on `research.html`, 4 on `index.html`
