@@ -3,8 +3,8 @@
 # Without a logo, a labeled placeholder box is shown.
 - name: U.S. Department of Energy, Office of Science
   url: https://www.energy.gov/science/office-science
-  logo: ""   # TODO: images/funding/doe-office-of-science.png
+  logo: images/funding/doe-office-of-science.png   # official SC co-brand logo, energy.gov/science/logos (use unaltered)
 
 - name: Ames National Laboratory (LDRD)
   url: https://www.ameslab.gov/
-  logo: ""   # TODO: images/funding/ames-national-laboratory.png
+  logo: images/funding/ames-national-laboratory.svg   # from the ameslab.gov site header
