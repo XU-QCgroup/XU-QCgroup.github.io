@@ -65,4 +65,4 @@ Needs Ruby ≥ 2.7 and Jekyll: `gem install jekyll`, then `jekyll serve` and ope
 - `_data/news.yml`: SULI student's name (optional)
 - `contact.html`: `office` (building and room)
 - `opportunities.html`: `status` (current openings)
-- Figures: 4 placeholders on `research.html`, 4 on `index.html`
+- Figure: 1 placeholder on `research.html` (Critical Materials section); source figures go in `images/research/`
