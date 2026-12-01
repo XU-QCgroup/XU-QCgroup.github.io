@@ -37,7 +37,13 @@
   members:
     - name: Gregory Curtin
       photo: images/people/gregory-curtin.jpg
-      role: Postdoctoral Research Associate, Ames National Laboratory   # TODO: confirm title
+      role: Postdoctoral Research Associate, Ames National Laboratory
+      bio: >-
+        Gregory earned a B.S. in Chemistry from the Rochester Institute of Technology and
+        a Ph.D. in Chemistry from North Carolina State University under Prof. Elena
+        Jakubikova. After conducting postdoctoral research at the University of North
+        Carolina at Chapel Hill with Prof. Elisa Pieri, Gregory joined Ames National
+        Laboratory as a Postdoctoral Research Associate in 2025.
       interests: ""  # TODO
       project: ""    # TODO
       email: ""      # TODO
