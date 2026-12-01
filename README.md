@@ -59,7 +59,7 @@ Needs Ruby ≥ 2.7 and Jekyll: `gem install jekyll`, then `jekyll serve` and ope
 ## Still to fill in (search for `TODO`)
 
 - `_data/links.yml`: Ames Lab profile, ISU profile, CV
-- `_data/people.yml`: Gregory Curtin's photo, title, interests, project, email
+- `_data/people.yml`: Gregory Curtin's interests, project, email (optional)
 - `_data/publications.yml`: confirm Connor's poster author list
 - `_data/news.yml`: SULI student's name (optional)
 - `opportunities.html`: `status` (current openings)
