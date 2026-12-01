@@ -64,7 +64,6 @@
     - name: Sam Leonard
       photo: images/people/sam-leonard.jpg
       role: Graduate Student, Department of Chemistry, Iowa State University
-      # TODO: review this draft with Sam
       interests: >-
         Intermolecular interactions and London dispersion, fragment-based quantum
         chemistry, and their uses across chemistry, physics, medicine, energy, and
